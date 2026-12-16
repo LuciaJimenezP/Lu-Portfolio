@@ -202,7 +202,13 @@ function renderCert(index) {
 
   certLightboxTitle.textContent = card.getAttribute("data-title");
   certLightboxIssuer.textContent = card.getAttribute("data-issuer");
-  certLightboxLink.href = card.getAttribute("data-link");
+  const link = card.getAttribute("data-link");
+  if (link) {
+    certLightboxLink.href = link;
+    certLightboxLink.style.display = "inline-block";
+  } else {
+    certLightboxLink.style.display = "none";
+  }
 }
 
 function openCertLightbox(index) {

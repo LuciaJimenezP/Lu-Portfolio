@@ -723,6 +723,13 @@ body::before {
 .skill.cisco:hover { color: #1ba0d7; }
 .skill.bizagi:hover { color: #ff6a00; }
 .skill.archimate:hover { color: #4a7ebb; }
+.skill.mysql:hover { color: #00758f; }
+.skill.python:hover { color: #3776ab; }
+.skill.php:hover { color: #777bb4; }
+.skill.aws:hover { color: #ff9900; }
+.skill.linux:hover { color: #e95420; }
+.skill.wordpress:hover { color: #21759b; }
+.skill.sap:hover { color: #0faaff; }
 
 .contact-section {
   position: relative;
